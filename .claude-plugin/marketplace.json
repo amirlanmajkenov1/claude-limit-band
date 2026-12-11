@@ -1,0 +1,5 @@
+{
+  "name": "claude-limit-band",
+  "owner": { "name": "amirlanmajkenov1" },
+  "plugins": [{ "name": "limit-band", "source": "./" }]
+}
